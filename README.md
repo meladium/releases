@@ -1,6 +1,6 @@
 # MELADIUM 试玩版
 
-本仓库只存放《MELADIUM》试玩版的桌面安装包，不含源码。安装包见 [Releases](https://github.com/soul-run/releases/releases)。
+本仓库只存放《MELADIUM》试玩版的桌面安装包，不含源码。安装包见 [Releases](https://github.com/meladium/releases/releases)。
 
 - 网页试玩与下载说明：https://zombie-tide.vercel.app/
 - 正式版本为桌面版；网页版只用于试玩。
@@ -10,7 +10,7 @@
 
 ---
 
-This repository holds only the desktop packages of the MELADIUM playtest builds; it contains no source code. Packages are under [Releases](https://github.com/soul-run/releases/releases).
+This repository holds only the desktop packages of the MELADIUM playtest builds; it contains no source code. Packages are under [Releases](https://github.com/meladium/releases/releases).
 
 - Play in the browser and read the download notes at https://zombie-tide.vercel.app/
 - The full release is the desktop version; the web version is for playtesting only.
